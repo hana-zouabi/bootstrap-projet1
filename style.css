@@ -1,0 +1,20 @@
+/* restaurant_styles.css */
+
+.hero {
+  height: 80vh;
+  background-color: rgb(172, 108, 11) center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+}
+
+.hero h1 {
+  font-size: 3.5rem;
+  font-weight: bold;
+}
+
+.hero .btn {
+  margin-top: 20px;
+}
